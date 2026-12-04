@@ -1,0 +1,27 @@
+{
+  "version": 4,
+  "assets": "https://yissok.github.io/pi-app-system-actions-dist/releases/d6b0514ca04147db235a3b0be98e5a8aed4090e4-47301256050-1",
+  "app": "pi-app-system-actions",
+  "global": "__sveltekit_1vyts7y",
+  "start": "_app/immutable/entry/start.DISP_nC5.js",
+  "appEntry": "_app/immutable/entry/app.CcD1canr.js",
+  "styles": [],
+  "scripts": [],
+  "preloads": [
+    "https://yissok.github.io/pi-app-system-actions-dist/releases/d6b0514ca04147db235a3b0be98e5a8aed4090e4-47301256050-1/_app/immutable/entry/start.DISP_nC5.js",
+    "https://yissok.github.io/pi-app-system-actions-dist/releases/d6b0514ca04147db235a3b0be98e5a8aed4090e4-47301256050-1/_app/immutable/chunks/C5Ruoomo.js",
+    "https://yissok.github.io/pi-app-system-actions-dist/releases/d6b0514ca04147db235a3b0be98e5a8aed4090e4-47301256050-1/_app/immutable/chunks/BVaEBgjl.js",
+    "https://yissok.github.io/pi-app-system-actions-dist/releases/d6b0514ca04147db235a3b0be98e5a8aed4090e4-47301256050-1/_app/immutable/chunks/COX_uJbV.js",
+    "https://yissok.github.io/pi-app-system-actions-dist/releases/d6b0514ca04147db235a3b0be98e5a8aed4090e4-47301256050-1/_app/immutable/entry/app.CcD1canr.js",
+    "https://yissok.github.io/pi-app-system-actions-dist/releases/d6b0514ca04147db235a3b0be98e5a8aed4090e4-47301256050-1/_app/immutable/chunks/RWSRJw-1.js",
+    "https://yissok.github.io/pi-app-system-actions-dist/releases/d6b0514ca04147db235a3b0be98e5a8aed4090e4-47301256050-1/_app/immutable/chunks/C8zc8B5y.js",
+    "https://yissok.github.io/pi-app-system-actions-dist/releases/d6b0514ca04147db235a3b0be98e5a8aed4090e4-47301256050-1/_app/immutable/chunks/BJB-02AM.js",
+    "https://yissok.github.io/pi-app-system-actions-dist/releases/d6b0514ca04147db235a3b0be98e5a8aed4090e4-47301256050-1/_app/immutable/chunks/BG6Xz3qt.js",
+    "https://yissok.github.io/pi-app-system-actions-dist/releases/d6b0514ca04147db235a3b0be98e5a8aed4090e4-47301256050-1/_app/immutable/nodes/0.CGkOEQNc.js"
+  ],
+  "social": {
+    "title": "Pi App System Actions",
+    "description": "An interactive website created with Project Factory."
+  },
+  "viewport": "width=device-width, initial-scale=1"
+}
